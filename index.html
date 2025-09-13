@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Professional Portfolio</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">MyPortfolio</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="themeToggle">🌙</button>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <h1>Hello, I'm <span>Abilassh</span></h1>
+    <p>Aspiring Data Analyst | Sports Enthusiast</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate professional with experience in IT and a strong interest 
+      in data analysis and sports analytics. My goal is to combine technology 
+      and sports to create impactful insights.
+    <p>
+      <div class="profile">
+  <img src="WhatsApp Image 2025-09-13 at 18.57.06_f00a76b2.jpg"alt="Your Name" class="profile-pic">
+</div>
+    </p>
+    </p>
+    <a href="https://drive.google.com/file/d/1FM_YUHNQonGZamLofivkp8Dc_uwMQitP/view?usp=drivesdkclass"class="btn" download>Download Resume</a>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skill-list">
+      <div class="skill">HTML / CSS / JavaScript</div>
+      <div class="skill">SQL & Data Analysis</div>
+      <div class="skill">Boomi</div>
+      <div class="skill">Kronos</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+  <div class="slideshow-container">
+
+    <div class="project-slide fade">
+      <h3>Portfolio Website</h3>
+      <p>Designed a responsive portfolio using HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="project-slide fade">
+      <h3>Sports Data Dashboard</h3>
+      <p>Analyzed football stats and built a visualization dashboard in Python.</p>
+    </div>
+
+    <div class="project-slide fade">
+      <h3>SQL Reporting System</h3>
+      <p>Developed automated queries to generate business reports.</p>
+    </div>
+
+    <!-- Navigation Arrows -->
+    <a class="prev" onclick="plusSlides(-1)">❮</a>
+    <a class="next" onclick="plusSlides(1)">❯</a>
+  </div>
+
+  <!-- Dots -->
+  <div class="dots">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+  </div>
+</section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/abilassh-yl-648459213" target="_blank">LinkedIn</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
+      <a href="mailto:abilassh45@gmail.com">Email</a>
+    </div> 
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Abilassh | All Rights Reserved</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
